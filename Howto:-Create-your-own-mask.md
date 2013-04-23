@@ -29,7 +29,7 @@ So we start with the definition of 9 and rename it to p (p ~ phonenumber)
       }
 ```
 
-We need to allow the definition to allow a - in the mask.
+We need to allow the definition to allow a '-' in the mask.
 So we adjust the regex to just do that.
 ```javascript
  'p': {
