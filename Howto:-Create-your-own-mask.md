@@ -21,3 +21,10 @@ So we start with the definition of 9 and rename it to p (p ~ phonenumber)
        cardinality: 1
       }
 ```
+
+```javascript
+ 'p': {
+       validator: "[0-9]",
+       cardinality: 1
+      }
+```
