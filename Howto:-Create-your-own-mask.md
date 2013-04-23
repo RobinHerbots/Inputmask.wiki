@@ -15,9 +15,9 @@ What gets close?
 a mask like $(selector).inputmask("9", { repeat: 10, greedy: false}); is close.
 
 So we start with the definition of 9 and rename it to p (p ~ phonenumber)
-'''javascript
+```javascript
  '9': {
        validator: "[0-9]",
        cardinality: 1
       }
-'''
+```
