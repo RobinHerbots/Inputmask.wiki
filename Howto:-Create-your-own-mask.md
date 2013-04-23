@@ -1,0 +1,1 @@
+[Readme](https://github.com/RobinHerbots/jquery.inputmask)
