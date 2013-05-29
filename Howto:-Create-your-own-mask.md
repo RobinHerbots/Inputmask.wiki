@@ -54,3 +54,31 @@ Let's rewrite the same definition as a function instead of a regex.
        cardinality: 1
  }
 ```
+
+In order to see if there is only one instance of the -; we need to validate on the whole input.
+
+```javascript
+ 'p': {
+       validator: function (chrs, buffer, pos, strict, opts) {
+                        var cbuffer = buffer.slice();
+                            cbuffer.splice(pos, 0, chrs);
+                            var bufferStr = cbuffer.join('');
+                        return new RegExp("^[0-9\\-]*$").test(bufferStr);
+                  },
+       cardinality: 1
+ }
+```
+
+And finally make some changes to the regex to restrict the -
+
+```javascript
+ 'p': {
+       validator: function (chrs, buffer, pos, strict, opts) {
+                        var cbuffer = buffer.slice();
+                            cbuffer.splice(pos, 0, chrs);
+                            var bufferStr = cbuffer.join('');
+                        return new RegExp("^[0-9]*(\\-)?[0-9]*$").test(bufferStr);
+                  },
+       cardinality: 1
+ }
+```
