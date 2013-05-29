@@ -44,7 +44,7 @@ But we only want 1 minus allowed.
 
 ##Crafting
 
-Let's rewrite the definition as a function instead of a regex.
+Let's rewrite the same definition as a function instead of a regex.
 
 ```javascript
  'p': {
