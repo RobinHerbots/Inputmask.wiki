@@ -38,4 +38,19 @@ So we adjust the regex to just do that.
       }
 ```
 
-to be continued, ...
+Now using a mask like $(selector).inputmask("p", { repeat: 10, greedy: false}); allows for input of numbers including a minus.
+
+But we only want 1 minus allowed.
+
+##Crafting
+
+Let's rewrite the definition as a function instead of a regex.
+
+```javascript
+ 'p': {
+       validator: function (chrs, buffer, pos, strict, opts) {
+                            return new RegExp("[0-9\\-]").test(chrs);
+                  },
+       cardinality: 1
+ }
+```
