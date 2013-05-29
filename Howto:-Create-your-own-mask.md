@@ -55,7 +55,7 @@ Let's rewrite the same definition as a function instead of a regex.
  }
 ```
 
-In order to see if there is only one instance of the -; we need to validate on the whole input.
+In order to see if there is only one instance of the - we need to validate on the whole input.
 
 ```javascript
  'p': {
