@@ -33,7 +33,7 @@ We need to allow the definition to allow a '-' in the mask.
 So we adjust the regex to just do that.
 ```javascript
  'p': {
-       validator: "[0-9\-]",
+       validator: "[0-9\\-]",
        cardinality: 1
       }
 ```
