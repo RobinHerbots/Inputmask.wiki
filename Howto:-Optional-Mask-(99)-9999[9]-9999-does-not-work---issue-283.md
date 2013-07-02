@@ -2,8 +2,8 @@
 
 When you define a mask with an optional character like the mask (99) 9999[9]-9999, the mask gets translated to
 
-1. * (99) 99999-9999
-1. * (99) 9999-9999
+1. (99) 99999-9999
+2. (99) 9999-9999
 
 As you can see, the input for the second mask is completely valid for the first mask.
 
