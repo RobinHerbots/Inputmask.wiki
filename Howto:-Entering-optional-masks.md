@@ -11,4 +11,4 @@ So if you want to enter data for mask 2 and start typing 1212341234 you get (12)
 
 To solve this you have to make clear your intention; that you want to enter mask 2.
 
-You need to type 121234-1234 (or 121234<space>1234) which will result in (12) 1234-1234
+You need to type 121234-1234 (or 121234 1234) which will result in (12) 1234-1234
