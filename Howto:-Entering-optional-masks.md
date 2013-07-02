@@ -1,4 +1,4 @@
-# Mask (99) 9999[9]-9999 does not work - see issue 283
+### Mask (99) 9999[9]-9999 does not work - see issue 283
 
 When you define a mask with an optional character like the mask (99) 9999[9]-9999, the mask gets translated to
 
