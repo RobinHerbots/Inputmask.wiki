@@ -1,4 +1,4 @@
-Some day will come that you cannot create your mask with the default definitions or with some predefined aliases.  So it's time to create it yourself.
+A day will come where you cannot create your mask with the default definitions or with any predefined aliases.  So it's time to create it yourself.
 
 ## Context
 
@@ -9,8 +9,8 @@ How can i restrict the dashes to one?
 
 ## Exploration
 
-First thing to check.  What is already available?  Does there exist an alias?  Does there exist a definition?
-What gets close?
+First thing to check:  What is already available?  Does an alias exist?  Does a definition exist?
+What gets us closest?
 
 a mask like $(selector).inputmask("9", { repeat: 10, greedy: false}); is close.
 
