@@ -9,23 +9,18 @@ In the context of the inputmask I advice to use the data-inputmask attribute in 
 Instead of putting too many options into the data-inputmask attribute we define a custom alias.
 Into the custom alias we define the mask and required options
 ```javascript
-(function ($) {
-    $.extend($.inputmask.defaults.aliases, {
-        'customAlias': {
-            autoUnmask: true,
-            mask: "999-999-999",
-            oncomplete: function() {
-                 //do something
-            },
-            onincomplete: function() {
-                 //do something
-            }, 
-
-           .............
-
-        }
-    });
-})(jQuery);
+Inputmask.extendAliases({
+  'customAlias': {
+    autoUnmask: true,
+    mask: "999-999-999",
+    oncomplete: function() {
+     // do something
+    },
+    onincomplete: function() {
+     // do something
+    }
+  }
+});
 ```
 Into the html
 ```html
