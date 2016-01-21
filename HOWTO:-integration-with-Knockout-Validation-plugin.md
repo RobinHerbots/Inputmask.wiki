@@ -2,9 +2,9 @@ This applies to users of Knockout.js + knockout validation plugin.
 
 ***
 
-Inside your ko.validation.rules[] extender you can use external library, like jQuery Inputmask , to do actual validation. We 'll be validating a phone with [auto-selection of] multiple masks,  showing the country your phone is from, + a country flag with a bit of tweaking.
+Inside your ko.validation.rules[] extender you can use external library, like jQuery Inputmask , to do actual validation. We 'll be validating a phone with [auto-selection of] multiple masks.  
 
-Note: it's just an example, may be inefficient, just shows some opportunities. See [full example at Jsfiddle](https://jsfiddle.net/ichepurnoy/5zy10bsL/18/), and its comments.
+Note: it's just an example, may be inefficient, just shows some opportunities. See [full example at Jsfiddle](https://jsfiddle.net/ichepurnoy/5zy10bsL/18/), and its comments. It's showing the country your phone is from, + a country flag with a bit of tweaking.
 
 basic steps are as follows: 
 *  we include libraries, tested  on:
