@@ -42,7 +42,7 @@ Now using a mask like $(selector).inputmask("p", { repeat: 10, greedy: false}); 
 
 But we only want 1 minus allowed.
 
-##Crafting
+## Crafting
 
 Let's rewrite the same definition as a function instead of a regex.
 
